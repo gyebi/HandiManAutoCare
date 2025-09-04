@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources
+    xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base application theme -->
+    <style name="Theme.HandiManAutoCareTheme" parent="Theme.Material3.DayNight.NoActionBar">
+        <!-- Optional window background etc. -->
+
+        <item name="android:windowBackground">@color/splash_bg</item>
+        <item name="android:colorAccent">@color/brand_accent</item>
+        <item name="android:textColorPrimary">@color/on_splash</item>
+    </style>
+</resources>

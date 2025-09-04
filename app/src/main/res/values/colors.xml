@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="splash_bg">#FFFFFF</color> <!-- dark navy -->
+    <color name="brand_accent">#00D4A6</color> <!-- teal accent -->
+    <color name="on_splash">#2196F3</color>
+    <color name="trio_sunset">#E0222E</color>
+    <color name="bondi_blue_dark">#1A3A59</color>
+    <color name="trio_sunrise">#F1D043</color>
+    <color name="bondi_blue_light">#5286AA</color>
+
+
+
+
+
+</resources>

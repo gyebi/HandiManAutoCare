@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "410742331256",
+    "project_id": "handimanautocare",
+    "storage_bucket": "handimanautocare.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:410742331256:android:56ad8fab338a82fca49a8d",
+        "android_client_info": {
+          "package_name": "com.example.handimanautocare"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "410742331256-te33rho2ru0u4270bprldahs2v9ffg40.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.handimanautocare",
+            "certificate_hash": "a05b4a54c7e6900274a8c2e0d5d43df48a2cb132"
+          }
+        },
+        {
+          "client_id": "410742331256-6bcttml3mdf2h422jnf0fjouu2d35q7r.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCbzIBr5A9wvSTAqN5s8Vjx5beKc6SDbFE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "410742331256-6bcttml3mdf2h422jnf0fjouu2d35q7r.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
